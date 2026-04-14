@@ -1,9 +1,9 @@
 # OxphosMap
-Mapping logFCs onto one of 5 OXPHOS complexes using PyMOL. Upregulated and downregulated genes/proteins are represented with red and blue, respectively. 
+Python tool for mapping differential expression data onto OXPHOS complex structures using PyMOL. Upregulated and downregulated genes/proteins are represented with red and blue, respectively. 
 
 # Arguments
 
-    -p: Path to the log2FC data. This should include a column called Log2FC and GeneID (With NCBI gene IDs)
+    -p: Path to the log2FC data. Data must include columns Log2FC and GeneID (With NCBI gene IDs)
     -s: Path to the structure information data file. Must contain columns Chain, pdb and GeneID. Chain must refer to the chain name in the structure, such as “chain P”.
     -l: the log2FC limit (absolute values). Fx, a limit of 2 means that values above 2 and below -2 will just be set to 2 or -2, respectively. 
     -c: The OXPHOS complex to visualize (CI, CII, CIII, CIV or CV)
