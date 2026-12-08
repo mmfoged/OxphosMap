@@ -69,7 +69,7 @@ def parse_arguments():
 
 # ----- Load data --------------------
 
-def load_data(file_path: str, structure_info_path: str) -> tuple[pd.DataFrame, pd.DataFrame]:
+def load_data(file_path: str | Path, structure_info_path: str | Path) -> tuple[pd.DataFrame, pd.DataFrame]:
 
     """
     Loads data and checks for the required columns. 
@@ -161,7 +161,7 @@ def merge_and_color_nas(structure_info, fc_data_colors, na_color="#3E3E3E"):
 
 # ----- Write the merged data to a csv file --------------------
 
-def write_processed_data_to_csv(structure_merged, file_path):
+def write_processed_data_to_csv(structure_merged: pd.DataFrame, file_path: Path) -> None:
     """
     Ads a '_processed' suffix to the logFC file path and saves a csv of the merged 
     logFC data and metadata. 
