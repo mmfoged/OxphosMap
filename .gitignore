@@ -1,7 +1,8 @@
 *
 !*.py
-!README.txt
+!README.md
 !.gitignore
+!environment.yml
 !Data/All_complexes.csv
 !Data/data_example_processed.csv
 !Data/data_example.csv
